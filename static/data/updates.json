@@ -2,6 +2,24 @@
   "updates": [
     {
       "id": "entry_0_0",
+      "date": "December 02, 2026",
+      "updated": "2026-12-02T00:00:00-08:00",
+      "type": "Feature",
+      "description_html": "<p>You can view the data products that a Delta Sharing connection catalog has\npublished to SAP Business Data Cloud (BDC), and unpublish them, in the Google\nCloud console or with the <code>gcloud biglake data-product-sharing unpublish</code>\ncommand. Unpublishing deletes the share in SAP BDC and revokes SAP BDC's access\nto the shared Apache Iceberg tables. This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n<p>For more information, see <a href=\"https://docs.cloud.google.com/lakehouse/docs/publish-data-to-sap-bdc#unpublish\">View and unpublish data\nproducts</a>.</p>",
+      "description_text": "You can view the data products that a Delta Sharing connection catalog has\npublished to SAP Business Data Cloud (BDC), and unpublish them, in the Google\nCloud console or with the gcloud biglake data-product-sharing unpublish\ncommand. Unpublishing deletes the share in SAP BDC and revokes SAP BDC's access\nto the shared Apache Iceberg tables. This feature is\ngenerally available\n(GA).\nFor more information, see View and unpublish data\nproducts.",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_02_2026"
+    },
+    {
+      "id": "entry_1_0",
+      "date": "December 01, 2026",
+      "updated": "2026-12-01T00:00:00-08:00",
+      "type": "Feature",
+      "description_html": "<p>You can now use Google Drive objects with\n<a href=\"https://docs.cloud.google.com/bigquery/docs/work-with-objectref#create-objectref-drive\"><code>ObjectRef</code> values</a>\nand the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions#objlist\"><code>OBJ.LIST</code></a>,\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions#objmake_ref\"><code>OBJ.MAKE_REF</code></a>,\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions#objfetch_metadata\"><code>OBJ.FETCH_METADATA</code></a>\nfunctions to discover and analyze unstructured data that's stored in Google Drive.\nYou can pass Google Drive <code>ObjectRef</code> values directly into BigQuery\n<a href=\"https://docs.cloud.google.com/bigquery/docs/analyze-multimodal-data#generative_ai_functions\">generative AI functions</a>\nfor multimodal analysis using your Google Account user credentials.</p>\n<p>This feature is in\n<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a> and requires\nallowlisting. To request access for your project, send an email to\n<a href=\"mailto:bq-objectref-feedback@google.com\">bq-objectref-feedback@google.com</a>\nwith your project ID.</p>",
+      "description_text": "You can now use Google Drive objects with\nObjectRef values\nand the\nOBJ.LIST,\nOBJ.MAKE_REF,\nand\nOBJ.FETCH_METADATA\nfunctions to discover and analyze unstructured data that's stored in Google Drive.\nYou can pass Google Drive ObjectRef values directly into BigQuery\ngenerative AI functions\nfor multimodal analysis using your Google Account user credentials.\nThis feature is in\nPreview and requires\nallowlisting. To request access for your project, send an email to\nbq-objectref-feedback@google.com\nwith your project ID.",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_01_2026"
+    },
+    {
+      "id": "entry_2_0",
       "date": "November 25, 2026",
       "updated": "2026-11-25T00:00:00-08:00",
       "type": "Feature",
@@ -10,7 +28,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_25_2026"
     },
     {
-      "id": "entry_0_1",
+      "id": "entry_2_1",
       "date": "November 25, 2026",
       "updated": "2026-11-25T00:00:00-08:00",
       "type": "Deprecated",
@@ -19,7 +37,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_25_2026"
     },
     {
-      "id": "entry_1_0",
+      "id": "entry_3_0",
       "date": "November 24, 2026",
       "updated": "2026-11-24T00:00:00-08:00",
       "type": "Feature",
@@ -28,7 +46,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_24_2026"
     },
     {
-      "id": "entry_1_1",
+      "id": "entry_3_1",
       "date": "November 24, 2026",
       "updated": "2026-11-24T00:00:00-08:00",
       "type": "Feature",
@@ -37,7 +55,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_24_2026"
     },
     {
-      "id": "entry_1_2",
+      "id": "entry_3_2",
       "date": "November 24, 2026",
       "updated": "2026-11-24T00:00:00-08:00",
       "type": "Feature",
@@ -46,7 +64,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_24_2026"
     },
     {
-      "id": "entry_2_0",
+      "id": "entry_4_0",
       "date": "November 23, 2026",
       "updated": "2026-11-23T00:00:00-08:00",
       "type": "Feature",
@@ -55,7 +73,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_23_2026"
     },
     {
-      "id": "entry_2_1",
+      "id": "entry_4_1",
       "date": "November 23, 2026",
       "updated": "2026-11-23T00:00:00-08:00",
       "type": "Feature",
@@ -64,7 +82,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_23_2026"
     },
     {
-      "id": "entry_2_2",
+      "id": "entry_4_2",
       "date": "November 23, 2026",
       "updated": "2026-11-23T00:00:00-08:00",
       "type": "Feature",
@@ -73,7 +91,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_23_2026"
     },
     {
-      "id": "entry_3_0",
+      "id": "entry_5_0",
       "date": "November 19, 2026",
       "updated": "2026-11-19T00:00:00-08:00",
       "type": "Feature",
@@ -82,7 +100,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026"
     },
     {
-      "id": "entry_3_1",
+      "id": "entry_5_1",
       "date": "November 19, 2026",
       "updated": "2026-11-19T00:00:00-08:00",
       "type": "Feature",
@@ -91,7 +109,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026"
     },
     {
-      "id": "entry_3_2",
+      "id": "entry_5_2",
       "date": "November 19, 2026",
       "updated": "2026-11-19T00:00:00-08:00",
       "type": "Feature",
@@ -100,7 +118,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026"
     },
     {
-      "id": "entry_3_3",
+      "id": "entry_5_3",
       "date": "November 19, 2026",
       "updated": "2026-11-19T00:00:00-08:00",
       "type": "Security",
@@ -109,7 +127,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026"
     },
     {
-      "id": "entry_4_0",
+      "id": "entry_6_0",
       "date": "November 18, 2026",
       "updated": "2026-11-18T00:00:00-08:00",
       "type": "Feature",
@@ -118,7 +136,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_18_2026"
     },
     {
-      "id": "entry_4_1",
+      "id": "entry_6_1",
       "date": "November 18, 2026",
       "updated": "2026-11-18T00:00:00-08:00",
       "type": "Feature",
@@ -127,7 +145,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_18_2026"
     },
     {
-      "id": "entry_4_2",
+      "id": "entry_6_2",
       "date": "November 18, 2026",
       "updated": "2026-11-18T00:00:00-08:00",
       "type": "Feature",
@@ -136,7 +154,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_18_2026"
     },
     {
-      "id": "entry_5_0",
+      "id": "entry_7_0",
       "date": "November 17, 2026",
       "updated": "2026-11-17T00:00:00-08:00",
       "type": "Feature",
@@ -145,7 +163,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_17_2026"
     },
     {
-      "id": "entry_5_1",
+      "id": "entry_7_1",
       "date": "November 17, 2026",
       "updated": "2026-11-17T00:00:00-08:00",
       "type": "Feature",
@@ -154,7 +172,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_17_2026"
     },
     {
-      "id": "entry_5_2",
+      "id": "entry_7_2",
       "date": "November 17, 2026",
       "updated": "2026-11-17T00:00:00-08:00",
       "type": "Feature",
@@ -163,7 +181,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_17_2026"
     },
     {
-      "id": "entry_5_3",
+      "id": "entry_7_3",
       "date": "November 17, 2026",
       "updated": "2026-11-17T00:00:00-08:00",
       "type": "Feature",
@@ -172,7 +190,16 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_17_2026"
     },
     {
-      "id": "entry_6_0",
+      "id": "entry_8_0",
+      "date": "November 16, 2026",
+      "updated": "2026-11-16T00:00:00-08:00",
+      "type": "Feature",
+      "description_html": "<p>You can create, manage, and query\n<a href=\"https://docs.cloud.google.com/lakehouse/docs/manage-views\">Apache Iceberg views</a> in the Lakehouse runtime\ncatalog from Iceberg-compatible open source engines such as Apache Spark and\nTrino through the Apache Iceberg REST catalog endpoint\n(<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>). Iceberg\nviews are open, non-materialized logical tables defined by SQL that you can use\nto build modular SQL pipelines and expose curated projections over Apache\nIceberg tables.</p>",
+      "description_text": "You can create, manage, and query\nApache Iceberg views in the Lakehouse runtime\ncatalog from Iceberg-compatible open source engines such as Apache Spark and\nTrino through the Apache Iceberg REST catalog endpoint\n(Preview). Iceberg\nviews are open, non-materialized logical tables defined by SQL that you can use\nto build modular SQL pipelines and expose curated projections over Apache\nIceberg tables.",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_16_2026"
+    },
+    {
+      "id": "entry_9_0",
       "date": "November 13, 2026",
       "updated": "2026-11-13T00:00:00-08:00",
       "type": "Feature",
@@ -181,7 +208,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_13_2026"
     },
     {
-      "id": "entry_7_0",
+      "id": "entry_10_0",
       "date": "November 12, 2026",
       "updated": "2026-11-12T00:00:00-08:00",
       "type": "Feature",
@@ -190,7 +217,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_12_2026"
     },
     {
-      "id": "entry_7_1",
+      "id": "entry_10_1",
       "date": "November 12, 2026",
       "updated": "2026-11-12T00:00:00-08:00",
       "type": "Feature",
@@ -199,7 +226,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_12_2026"
     },
     {
-      "id": "entry_8_0",
+      "id": "entry_11_0",
       "date": "November 11, 2026",
       "updated": "2026-11-11T00:00:00-08:00",
       "type": "Feature",
@@ -208,7 +235,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_11_2026"
     },
     {
-      "id": "entry_8_1",
+      "id": "entry_11_1",
       "date": "November 11, 2026",
       "updated": "2026-11-11T00:00:00-08:00",
       "type": "Feature",
@@ -217,7 +244,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_11_2026"
     },
     {
-      "id": "entry_8_2",
+      "id": "entry_11_2",
       "date": "November 11, 2026",
       "updated": "2026-11-11T00:00:00-08:00",
       "type": "Feature",
@@ -226,7 +253,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_11_2026"
     },
     {
-      "id": "entry_8_3",
+      "id": "entry_11_3",
       "date": "November 11, 2026",
       "updated": "2026-11-11T00:00:00-08:00",
       "type": "Feature",
@@ -235,7 +262,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_11_2026"
     },
     {
-      "id": "entry_9_0",
+      "id": "entry_12_0",
       "date": "November 10, 2026",
       "updated": "2026-11-10T00:00:00-08:00",
       "type": "Feature",
@@ -244,7 +271,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_10_2026"
     },
     {
-      "id": "entry_9_1",
+      "id": "entry_12_1",
       "date": "November 10, 2026",
       "updated": "2026-11-10T00:00:00-08:00",
       "type": "Feature",
@@ -253,7 +280,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_10_2026"
     },
     {
-      "id": "entry_10_0",
+      "id": "entry_13_0",
       "date": "November 09, 2026",
       "updated": "2026-11-09T00:00:00-08:00",
       "type": "Feature",
@@ -262,7 +289,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_09_2026"
     },
     {
-      "id": "entry_10_1",
+      "id": "entry_13_1",
       "date": "November 09, 2026",
       "updated": "2026-11-09T00:00:00-08:00",
       "type": "Feature",
@@ -271,7 +298,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_09_2026"
     },
     {
-      "id": "entry_10_2",
+      "id": "entry_13_2",
       "date": "November 09, 2026",
       "updated": "2026-11-09T00:00:00-08:00",
       "type": "Feature",
@@ -280,7 +307,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_09_2026"
     },
     {
-      "id": "entry_10_3",
+      "id": "entry_13_3",
       "date": "November 09, 2026",
       "updated": "2026-11-09T00:00:00-08:00",
       "type": "Feature",
@@ -289,7 +316,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_09_2026"
     },
     {
-      "id": "entry_11_0",
+      "id": "entry_14_0",
       "date": "November 06, 2026",
       "updated": "2026-11-06T00:00:00-08:00",
       "type": "Announcement",
@@ -298,7 +325,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_06_2026"
     },
     {
-      "id": "entry_11_1",
+      "id": "entry_14_1",
       "date": "November 06, 2026",
       "updated": "2026-11-06T00:00:00-08:00",
       "type": "Breaking",
@@ -307,7 +334,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_06_2026"
     },
     {
-      "id": "entry_11_2",
+      "id": "entry_14_2",
       "date": "November 06, 2026",
       "updated": "2026-11-06T00:00:00-08:00",
       "type": "Feature",
@@ -316,7 +343,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_06_2026"
     },
     {
-      "id": "entry_12_0",
+      "id": "entry_15_0",
       "date": "November 05, 2026",
       "updated": "2026-11-05T00:00:00-08:00",
       "type": "Feature",
@@ -325,7 +352,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_05_2026"
     },
     {
-      "id": "entry_12_1",
+      "id": "entry_15_1",
       "date": "November 05, 2026",
       "updated": "2026-11-05T00:00:00-08:00",
       "type": "Feature",
@@ -334,7 +361,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_05_2026"
     },
     {
-      "id": "entry_12_2",
+      "id": "entry_15_2",
       "date": "November 05, 2026",
       "updated": "2026-11-05T00:00:00-08:00",
       "type": "Change",
@@ -343,7 +370,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_05_2026"
     },
     {
-      "id": "entry_12_3",
+      "id": "entry_15_3",
       "date": "November 05, 2026",
       "updated": "2026-11-05T00:00:00-08:00",
       "type": "Feature",
@@ -352,7 +379,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_05_2026"
     },
     {
-      "id": "entry_13_0",
+      "id": "entry_16_0",
       "date": "November 03, 2026",
       "updated": "2026-11-03T00:00:00-08:00",
       "type": "Feature",
@@ -361,7 +388,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_03_2026"
     },
     {
-      "id": "entry_13_1",
+      "id": "entry_16_1",
       "date": "November 03, 2026",
       "updated": "2026-11-03T00:00:00-08:00",
       "type": "Change",
@@ -370,7 +397,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_03_2026"
     },
     {
-      "id": "entry_14_0",
+      "id": "entry_17_0",
       "date": "November 02, 2026",
       "updated": "2026-11-02T00:00:00-08:00",
       "type": "Feature",
@@ -379,7 +406,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_02_2026"
     },
     {
-      "id": "entry_14_1",
+      "id": "entry_17_1",
       "date": "November 02, 2026",
       "updated": "2026-11-02T00:00:00-08:00",
       "type": "Feature",
@@ -388,7 +415,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_02_2026"
     },
     {
-      "id": "entry_14_2",
+      "id": "entry_17_2",
       "date": "November 02, 2026",
       "updated": "2026-11-02T00:00:00-08:00",
       "type": "Feature",
@@ -397,7 +424,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_02_2026"
     },
     {
-      "id": "entry_14_3",
+      "id": "entry_17_3",
       "date": "November 02, 2026",
       "updated": "2026-11-02T00:00:00-08:00",
       "type": "Feature",
@@ -406,7 +433,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_02_2026"
     },
     {
-      "id": "entry_14_4",
+      "id": "entry_17_4",
       "date": "November 02, 2026",
       "updated": "2026-11-02T00:00:00-08:00",
       "type": "Feature",
@@ -415,7 +442,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_02_2026"
     },
     {
-      "id": "entry_14_5",
+      "id": "entry_17_5",
       "date": "November 02, 2026",
       "updated": "2026-11-02T00:00:00-08:00",
       "type": "Feature",
@@ -424,7 +451,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_02_2026"
     },
     {
-      "id": "entry_14_6",
+      "id": "entry_17_6",
       "date": "November 02, 2026",
       "updated": "2026-11-02T00:00:00-08:00",
       "type": "Feature",
@@ -433,7 +460,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_02_2026"
     },
     {
-      "id": "entry_15_0",
+      "id": "entry_18_0",
       "date": "October 30, 2026",
       "updated": "2026-10-30T00:00:00-07:00",
       "type": "Feature",
@@ -442,7 +469,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_30_2026"
     },
     {
-      "id": "entry_16_0",
+      "id": "entry_19_0",
       "date": "October 22, 2026",
       "updated": "2026-10-22T00:00:00-07:00",
       "type": "Feature",
@@ -451,7 +478,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_22_2026"
     },
     {
-      "id": "entry_17_0",
+      "id": "entry_20_0",
       "date": "October 21, 2026",
       "updated": "2026-10-21T00:00:00-07:00",
       "type": "Feature",
@@ -460,7 +487,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_21_2026"
     },
     {
-      "id": "entry_18_0",
+      "id": "entry_21_0",
       "date": "October 16, 2026",
       "updated": "2026-10-16T00:00:00-07:00",
       "type": "Feature",
@@ -469,7 +496,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_16_2026"
     },
     {
-      "id": "entry_19_0",
+      "id": "entry_22_0",
       "date": "October 15, 2026",
       "updated": "2026-10-15T00:00:00-07:00",
       "type": "Feature",
@@ -478,7 +505,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_15_2026"
     },
     {
-      "id": "entry_19_1",
+      "id": "entry_22_1",
       "date": "October 15, 2026",
       "updated": "2026-10-15T00:00:00-07:00",
       "type": "Feature",
@@ -487,7 +514,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_15_2026"
     },
     {
-      "id": "entry_19_2",
+      "id": "entry_22_2",
       "date": "October 15, 2026",
       "updated": "2026-10-15T00:00:00-07:00",
       "type": "Feature",
@@ -496,7 +523,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_15_2026"
     },
     {
-      "id": "entry_20_0",
+      "id": "entry_23_0",
       "date": "October 14, 2026",
       "updated": "2026-10-14T00:00:00-07:00",
       "type": "Feature",
@@ -505,7 +532,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026"
     },
     {
-      "id": "entry_20_1",
+      "id": "entry_23_1",
       "date": "October 14, 2026",
       "updated": "2026-10-14T00:00:00-07:00",
       "type": "Feature",
@@ -514,7 +541,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026"
     },
     {
-      "id": "entry_20_2",
+      "id": "entry_23_2",
       "date": "October 14, 2026",
       "updated": "2026-10-14T00:00:00-07:00",
       "type": "Feature",
@@ -523,7 +550,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026"
     },
     {
-      "id": "entry_20_3",
+      "id": "entry_23_3",
       "date": "October 14, 2026",
       "updated": "2026-10-14T00:00:00-07:00",
       "type": "Feature",
@@ -532,7 +559,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026"
     },
     {
-      "id": "entry_20_4",
+      "id": "entry_23_4",
       "date": "October 14, 2026",
       "updated": "2026-10-14T00:00:00-07:00",
       "type": "Feature",
@@ -541,7 +568,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026"
     },
     {
-      "id": "entry_21_0",
+      "id": "entry_24_0",
       "date": "October 13, 2026",
       "updated": "2026-10-13T00:00:00-07:00",
       "type": "Feature",
@@ -550,7 +577,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_13_2026"
     },
     {
-      "id": "entry_21_1",
+      "id": "entry_24_1",
       "date": "October 13, 2026",
       "updated": "2026-10-13T00:00:00-07:00",
       "type": "Feature",
@@ -559,7 +586,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_13_2026"
     },
     {
-      "id": "entry_22_0",
+      "id": "entry_25_0",
       "date": "October 12, 2026",
       "updated": "2026-10-12T00:00:00-07:00",
       "type": "Feature",
@@ -568,7 +595,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_12_2026"
     },
     {
-      "id": "entry_23_0",
+      "id": "entry_26_0",
       "date": "October 09, 2026",
       "updated": "2026-10-09T00:00:00-07:00",
       "type": "Feature",
@@ -577,7 +604,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_09_2026"
     },
     {
-      "id": "entry_23_1",
+      "id": "entry_26_1",
       "date": "October 09, 2026",
       "updated": "2026-10-09T00:00:00-07:00",
       "type": "Feature",
@@ -586,7 +613,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_09_2026"
     },
     {
-      "id": "entry_24_0",
+      "id": "entry_27_0",
       "date": "October 07, 2026",
       "updated": "2026-10-07T00:00:00-07:00",
       "type": "Feature",
@@ -595,7 +622,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_07_2026"
     },
     {
-      "id": "entry_25_0",
+      "id": "entry_28_0",
       "date": "October 06, 2026",
       "updated": "2026-10-06T00:00:00-07:00",
       "type": "Feature",
@@ -604,7 +631,7 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_06_2026"
     },
     {
-      "id": "entry_26_0",
+      "id": "entry_29_0",
       "date": "October 05, 2026",
       "updated": "2026-10-05T00:00:00-07:00",
       "type": "Feature",
@@ -613,96 +640,15 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_05_2026"
     },
     {
-      "id": "entry_26_1",
+      "id": "entry_29_1",
       "date": "October 05, 2026",
       "updated": "2026-10-05T00:00:00-07:00",
       "type": "Feature",
       "description_html": "<p>The <code>gemini-embedding-2</code> model works well for embedding long strings, including\nmultilingual and unstructured data. It supports a mix of text, images, audio,\nvideo, and PDF files. You can use this model in the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-embed\"><code>AI.EMBED</code></a>,\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-similarity\"><code>AI.SIMILARITY</code></a>,\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-embedding\"><code>AI.GENERATE_EMBEDDING</code></a>\nfunctions. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
       "description_text": "The gemini-embedding-2 model works well for embedding long strings, including\nmultilingual and unstructured data. It supports a mix of text, images, audio,\nvideo, and PDF files. You can use this model in the\nAI.EMBED,\nAI.SIMILARITY,\nand\nAI.GENERATE_EMBEDDING\nfunctions. This model is\ngenerally available.",
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_05_2026"
-    },
-    {
-      "id": "entry_27_0",
-      "date": "October 02, 2026",
-      "updated": "2026-10-02T00:00:00-07:00",
-      "type": "Feature",
-      "description_html": "<p>The <a href=\"https://docs.cloud.google.com/bigquery/docs/reference/libraries\">Rust SDK for BigQuery</a> is now\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
-      "description_text": "The Rust SDK for BigQuery is now\ngenerally available\n(GA).",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_02_2026"
-    },
-    {
-      "id": "entry_27_1",
-      "date": "October 02, 2026",
-      "updated": "2026-10-02T00:00:00-07:00",
-      "type": "Feature",
-      "description_html": "<p>The <a href=\"https://docs.cloud.google.com/gemini/data-agents/data-engineering-agent/agent-overview\">Data Engineering\nAgent</a> now supports\nthe <code>gemini-3.7-flash</code> model for the <code>us</code>, <code>eu</code>, and <code>global</code> multi-regional\nendpoints.</p>",
-      "description_text": "The Data Engineering\nAgent now supports\nthe gemini-3.7-flash model for the us, eu, and global multi-regional\nendpoints.",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_02_2026"
-    },
-    {
-      "id": "entry_28_0",
-      "date": "October 01, 2026",
-      "updated": "2026-10-01T00:00:00-07:00",
-      "type": "Change",
-      "description_html": "<p>An updated version of the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/odbc-jdbc-drivers#current_jdbc_driver\">Simba JDBC driver for BigQuery</a>\nis now available.</p>",
-      "description_text": "An updated version of the\nSimba JDBC driver for BigQuery\nis now available.",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_01_2026"
-    },
-    {
-      "id": "entry_28_1",
-      "date": "October 01, 2026",
-      "updated": "2026-10-01T00:00:00-07:00",
-      "type": "Feature",
-      "description_html": "<p><a href=\"https://docs.cloud.google.com/bigquery/docs/graph-chat\">Chatting with graphs</a> in\n<a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics#graphs\">conversational analytics</a>\nis now\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.\nYou can use a combination of multiple graphs, tables, views, and UDFs as data\nsources.</p>",
-      "description_text": "Chatting with graphs in\nconversational analytics\nis now\ngenerally available.\nYou can use a combination of multiple graphs, tables, views, and UDFs as data\nsources.",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_01_2026"
-    },
-    {
-      "id": "entry_28_2",
-      "date": "October 01, 2026",
-      "updated": "2026-10-01T00:00:00-07:00",
-      "type": "Feature",
-      "description_html": "<p>BigQuery pipelines provides support for automated metadata enrichment\nand Knowledge Catalog data quality scorecard integration. In addition, the\nData Engineering Agent can proactively generate semantic metadata for your\npipeline assets. For more information, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/manage-pipelines#metadata-scorecard\">Metadata enrichment and data quality scorecard integration</a>.\nThese features are\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
-      "description_text": "BigQuery pipelines provides support for automated metadata enrichment\nand Knowledge Catalog data quality scorecard integration. In addition, the\nData Engineering Agent can proactively generate semantic metadata for your\npipeline assets. For more information, see\nMetadata enrichment and data quality scorecard integration.\nThese features are\ngenerally available.",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_01_2026"
-    },
-    {
-      "id": "entry_29_0",
-      "date": "September 30, 2026",
-      "updated": "2026-09-30T00:00:00-07:00",
-      "type": "Feature",
-      "description_html": "<p>The BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/security-center-overview\">Security center</a> is now\navailable in the Google Cloud console. You can use the Security center to\nanalyze your data security profile, create and manage row- and column-level\nsecurity policies, and configure and manage data governance and policy tags.\nThis feature is <a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
-      "description_text": "The BigQuery Security center is now\navailable in the Google Cloud console. You can use the Security center to\nanalyze your data security profile, create and manage row- and column-level\nsecurity policies, and configure and manage data governance and policy tags.\nThis feature is generally available\n(GA).",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#September_30_2026"
-    },
-    {
-      "id": "entry_29_1",
-      "date": "September 30, 2026",
-      "updated": "2026-09-30T00:00:00-07:00",
-      "type": "Feature",
-      "description_html": "<p>BigQuery jobs explorer layout and filtering improvements, including status\ncounts in the filter bar, <a href=\"https://docs.cloud.google.com/bigquery/docs/admin-jobs-explorer#group-jobs\">resource grouping</a>, and <a href=\"https://docs.cloud.google.com/bigquery/docs/admin-jobs-explorer#view-metric-chart\">timeline metric charts</a>,\nare <a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a> (GA).</p>",
-      "description_text": "BigQuery jobs explorer layout and filtering improvements, including status\ncounts in the filter bar, resource grouping, and timeline metric charts,\nare generally available (GA).",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#September_30_2026"
-    },
-    {
-      "id": "entry_29_2",
-      "date": "September 30, 2026",
-      "updated": "2026-09-30T00:00:00-07:00",
-      "type": "Feature",
-      "description_html": "<p>You can now use the <a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions#objlist\"><code>OBJ.LIST</code> function</a>\nto perform spontaneous discovery and analysis of unstructured data. The\n<code>OBJ.LIST</code> function returns a table of metadata and <code>ObjectRef</code> values for\nfiles stored in Cloud Storage, and does not require you to create a persistent\nobject table.</p>\n<p>This feature is <a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
-      "description_text": "You can now use the OBJ.LIST function\nto perform spontaneous discovery and analysis of unstructured data. The\nOBJ.LIST function returns a table of metadata and ObjectRef values for\nfiles stored in Cloud Storage, and does not require you to create a persistent\nobject table.\nThis feature is generally available\n(GA).",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#September_30_2026"
-    },
-    {
-      "id": "entry_29_3",
-      "date": "September 30, 2026",
-      "updated": "2026-09-30T00:00:00-07:00",
-      "type": "Feature",
-      "description_html": "<p>You can now view the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/query-plan-explanation#dml_steps\"><code>UPDATE</code>, <code>DELETE</code>, <code>MERGE</code></a>,\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/query-plan-explanation#export_step\"><code>EXPORT</code></a>\nexecution steps in your query plans.</p>",
-      "description_text": "You can now view the\nUPDATE, DELETE, MERGE,\nand\nEXPORT\nexecution steps in your query plans.",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#September_30_2026"
     }
   ],
-  "last_updated": 1796183980.4051037,
+  "last_updated": 1796269148.9660165,
   "status": "success"
 }
