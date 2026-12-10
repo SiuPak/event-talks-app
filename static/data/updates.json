@@ -23,6 +23,15 @@
       "date": "December 09, 2026",
       "updated": "2026-12-09T00:00:00-08:00",
       "type": "Feature",
+      "description_html": "<p><a href=\"https://docs.cloud.google.com/bigquery/docs/reservations-assignments#conditional-assignments\">Conditional reservation assignments and assignment\nprecedence</a>\nare in <a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>. You\ncan route queries to dedicated or shared reservations by using Common\nExpression Language (CEL) conditions on job labels or job IDs, and use numeric\nprecedence to control which assignment applies when multiple rules match.</p>",
+      "description_text": "Conditional reservation assignments and assignment\nprecedence\nare in Preview. You\ncan route queries to dedicated or shared reservations by using Common\nExpression Language (CEL) conditions on job labels or job IDs, and use numeric\nprecedence to control which assignment applies when multiple rules match.",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_09_2026"
+    },
+    {
+      "id": "entry_0_3",
+      "date": "December 09, 2026",
+      "updated": "2026-12-09T00:00:00-08:00",
+      "type": "Feature",
       "description_html": "<p>You can pass <code>BYTES</code> values to the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions#bit_and\"><code>BIT_AND</code></a>,\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions#bit_or\"><code>BIT_OR</code></a>, and\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions#bit_xor\"><code>BIT_XOR</code></a>\nbitwise aggregate functions. This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
       "description_text": "You can pass BYTES values to the\nBIT_AND,\nBIT_OR, and\nBIT_XOR\nbitwise aggregate functions. This feature is\ngenerally available\n(GA).",
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_09_2026"
@@ -658,6 +667,6 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_09_2026"
     }
   ],
-  "last_updated": 1796862990.4148238,
+  "last_updated": 1796915028.7663808,
   "status": "success"
 }
