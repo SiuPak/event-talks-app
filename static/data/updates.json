@@ -5,12 +5,21 @@
       "date": "December 16, 2026",
       "updated": "2026-12-16T00:00:00-08:00",
       "type": "Feature",
+      "description_html": "<p>You can use the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/create-data-agents#review-agent-recommendations\">recommendation hub</a>\nin the conversational analytics agent editor\nto review and apply system-generated\nrecommendations to improve your data agent's accuracy and\ncoverage. Recommendations can improve your agent's instructions,\nknowledge sources, verified queries, and glossary terms.</p>\n<p>This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
+      "description_text": "You can use the\nrecommendation hub\nin the conversational analytics agent editor\nto review and apply system-generated\nrecommendations to improve your data agent's accuracy and\ncoverage. Recommendations can improve your agent's instructions,\nknowledge sources, verified queries, and glossary terms.\nThis feature is\ngenerally available\n(GA).",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026"
+    },
+    {
+      "id": "entry_0_1",
+      "date": "December 16, 2026",
+      "updated": "2026-12-16T00:00:00-08:00",
+      "type": "Feature",
       "description_html": "<p>You can now use the single query syntax when you call the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions#vector_search\"><code>VECTOR_SEARCH</code> function</a>\nto improve query performance when you search for a single vector. This feature\nis\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
       "description_text": "You can now use the single query syntax when you call the\nVECTOR_SEARCH function\nto improve query performance when you search for a single vector. This feature\nis\ngenerally available\n(GA).",
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026"
     },
     {
-      "id": "entry_0_1",
+      "id": "entry_0_2",
       "date": "December 16, 2026",
       "updated": "2026-12-16T00:00:00-08:00",
       "type": "Feature",
@@ -658,6 +667,6 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_15_2026"
     }
   ],
-  "last_updated": 1797461668.7334433,
+  "last_updated": 1797476482.8712575,
   "status": "success"
 }
