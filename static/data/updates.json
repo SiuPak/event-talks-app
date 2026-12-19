@@ -4,6 +4,15 @@
       "id": "entry_0_0",
       "date": "December 18, 2026",
       "updated": "2026-12-18T00:00:00-08:00",
+      "type": "Feature",
+      "description_html": "<p>BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/generative-ai-overview#locations\">generative AI functions</a>\nnow support the <code>gemini-helium</code> model. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
+      "description_text": "BigQuery generative AI functions\nnow support the gemini-helium model. This model is\ngenerally available.",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_18_2026"
+    },
+    {
+      "id": "entry_0_1",
+      "date": "December 18, 2026",
+      "updated": "2026-12-18T00:00:00-08:00",
       "type": "Announcement",
       "description_html": "<p>Data lineage reporting in Knowledge Catalog for BigQuery pipelines, announced on\n<a href=\"https://docs.cloud.google.com/bigquery/docs/release-notes#November_12_2026\">November 12, 2026</a>,\nis disabled by default. To enable data lineage reporting for a pipeline, set the\n<code>lineage.enabled</code> property to <code>true</code> in the <code>workflow_settings.yaml</code> file. For\nprerequisites and setup steps, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/manage-pipelines#enable-data-lineage\">Enable data lineage</a>.</p>",
       "description_text": "Data lineage reporting in Knowledge Catalog for BigQuery pipelines, announced on\nNovember 12, 2026,\nis disabled by default. To enable data lineage reporting for a pipeline, set the\nlineage.enabled property to true in the workflow_settings.yaml file. For\nprerequisites and setup steps, see\nEnable data lineage.",
@@ -649,6 +658,6 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_21_2026"
     }
   ],
-  "last_updated": 1797636105.949978,
+  "last_updated": 1797652758.0444236,
   "status": "success"
 }
