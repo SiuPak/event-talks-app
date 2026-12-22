@@ -298,6 +298,15 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026"
     },
     {
+      "id": "entry_14_4",
+      "date": "November 19, 2026",
+      "updated": "2026-11-19T00:00:00-08:00",
+      "type": "Feature",
+      "description_html": "<p>BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/generative-ai-overview#locations\">generative AI functions</a>\nnow support the <code>gemini-4-neon</code> model. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
+      "description_text": "BigQuery generative AI functions\nnow support the gemini-4-neon model. This model is\ngenerally available.",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026"
+    },
+    {
       "id": "entry_15_0",
       "date": "November 18, 2026",
       "updated": "2026-11-18T00:00:00-08:00",
@@ -658,6 +667,6 @@
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_21_2026"
     }
   ],
-  "last_updated": 1797962148.4762914,
+  "last_updated": 1797979664.250982,
   "status": "success"
 }
